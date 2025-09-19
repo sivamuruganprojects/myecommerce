@@ -4,6 +4,7 @@ import { useNavigate } from "react-router-dom";
 import { logout } from "../features/auth/authSlice";
 import axiosInstance from "../utils/axiosInstance";
 import "../css/login.css"; // reuse existing styles
+import userPhoto from "../assets/myphoto.jpeg";
 
 export default function MyAccount() {
   const dispatch = useDispatch();
@@ -99,7 +100,20 @@ export default function MyAccount() {
   return (
     <div className="login-page">
       <div className="login">
-        <h2>My Account</h2>
+        <div style={{ display: 'flex', alignItems: 'center', marginBottom: '20px' }}>
+          <img
+            src={userPhoto}
+            alt="User Avatar"
+            style={{
+              width: '50px',
+              height: '50px',
+              borderRadius: '50%',
+              marginRight: '15px',
+              objectFit: 'cover'
+            }}
+          />
+          <h2 style={{ margin: '0' }}>My Account</h2>
+        </div>
 
         <div className="account-info">
           <p><strong>User ID:</strong> {userInfo.user_id}</p>
