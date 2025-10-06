@@ -1,6 +1,6 @@
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
-from .routers import users, auth_router
+from .routers import users, auth_router, contact
 from .database import Base, engine
 
 Base.metadata.create_all(bind=engine)
@@ -24,3 +24,4 @@ app.add_middleware(
 # Routers
 app.include_router(auth_router.router)
 app.include_router(users.router)
+app.include_router(contact.router)
