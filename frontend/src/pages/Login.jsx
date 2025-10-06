@@ -78,6 +78,10 @@ export default function Login() {
         <a className="link" href="/signup">
           Sign Up
         </a>
+        <br /><br />
+        <a className="link" href="/contact">
+          Contact Us
+        </a>
       </div>
     </div>
   );
