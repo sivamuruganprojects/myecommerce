@@ -4,6 +4,7 @@ import Login from "./pages/Login";
 import Users from "./pages/Users";
 import Register from "./pages/Register";   // <-- import Register
 import MyAccount from "./pages/MyAccount";   // <-- import MyAccount
+import Contact from "./pages/Contact";   // <-- import Contact
 import ProtectedRoute from "./components/ProtectedRoute";
 
 function App() {
@@ -28,6 +29,7 @@ function App() {
             </ProtectedRoute>
           }
         />
+        <Route path="/contact" element={<Contact />} />   {/* <-- route for contact */}
       </Routes>
     </BrowserRouter>
   );

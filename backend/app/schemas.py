@@ -18,3 +18,12 @@ class UserBase(BaseModel):
 
     class Config:
         from_attributes = True
+
+class ContactFormRequest(BaseModel):
+    name: str
+    email: str
+    subject: str
+    message: str
+
+    class Config:
+        from_attributes = True
